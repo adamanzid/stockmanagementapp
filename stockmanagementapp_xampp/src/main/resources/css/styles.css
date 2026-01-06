@@ -1,0 +1,53 @@
+/* styles.css */
+
+.root {
+    -fx-font-family: "Arial";
+}
+
+.label {
+    -fx-font-size: 12pt;
+}
+
+.button {
+    -fx-font-size: 12pt;
+    -fx-padding: 5 10 5 10;
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.table-view {
+    -fx-base: #ecf0f1;
+    -fx-control-inner-background: #ecf0f1;
+    -fx-background-color: #ecf0f1;
+    -fx-table-cell-border-color: transparent;
+    -fx-table-header-border-color: transparent;
+    -fx-padding: 5;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #34495e;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #bdc3c7;
+}
+
+.text-field, .text-area {
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 3;
+    -fx-padding: 5;
+}
+
+#statusLabel {
+    -fx-font-weight: bold;
+}
